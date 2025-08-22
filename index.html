@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Bateria1 - Encontre sua bateria</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="app-header">
+  <img src="images/logo.png" class="logo" alt="Bateria1" id="btnReset"/>
+  <button class="whats-float" id="btnTopWhats" title="Falar no WhatsApp"></button>
+</header>
+
+<main>
+  <!-- FLUXO 1 -->
+  <section id="fluxo1" class="card">
+    <h1>Encontre a bateria certa</h1>
+    <div class="row">
+      <div class="col">
+        <label>Cidade</label>
+        <input id="cidade" list="listaCidades" placeholder="Digite sua cidade"/>
+        <datalist id="listaCidades"></datalist>
+      </div>
+      <div class="col">
+        <label>Marca do carro</label>
+        <input id="marca" placeholder="Ex.: Chevrolet" />
+      </div>
+      <div class="col">
+        <label>Modelo</label>
+        <input id="modelo" placeholder="Ex.: Onix" />
+      </div>
+      <div class="col">
+        <label>Ano</label>
+        <input id="ano" type="number" placeholder="Ex.: 2019" />
+      </div>
+      <div class="col">
+        <label>Versão / Motorização</label>
+        <input id="motor" placeholder="Ex.: 1.4" />
+      </div>
+    </div>
+    <div class="row">
+      <button id="btnBuscar" class="primary">Buscar</button>
+    </div>
+  </section>
+
+  <!-- FLUXO 2 -->
+  <section id="fluxo2" class="card hidden">
+    <h2>Escolha sua bateria</h2>
+    <p id="carResumo" class="muted"></p>
+    <div class="grade">
+      <!-- MOURA -->
+      <article class="bateria" data-brand="Moura">
+        <div class="bateria-head">
+          <h3>MOURA</h3>
+          <button class="pick" aria-label="Selecionar Moura" data-brand="Moura"></button>
+        </div>
+        <img src="images/moura.png" alt="Bateria Moura" class="foto"/>
+        <div class="meta">
+          <div><strong>Modelo:</strong> <span class="modelo">-</span></div>
+          <div><strong>Amperagem:</strong> <span class="amp">-</span></div>
+          <div><strong>Garantia:</strong> <span class="garantia">-</span></div>
+        </div>
+        <div class="preco">
+          <div><strong>Valor:</strong> R$ <span class="valor">-</span></div>
+          <div class="parcelas">(10x R$ <span class="parcela">-</span>)</div>
+          <div class="media"><strong>Média últimos 90 dias:</strong><br/>
+            R$ <span class="rmin">-</span> ~ R$ <span class="rmax">-</span>
+          </div>
+        </div>
+        <div class="beneficios">
+          <div class="title">Benefícios:</div>
+          <ul>
+            <li>Maior Assistência Nacional</li>
+            <li>Original de Montadora ~70%</li>
+            <li>Mais Vendida e Alta Durabilidade</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- HELIAR -->
+      <article class="bateria" data-brand="Heliar">
+        <div class="bateria-head">
+          <h3>HELIAR</h3>
+          <button class="pick" aria-label="Selecionar Heliar" data-brand="Heliar"></button>
+        </div>
+        <img src="images/heliar.png" alt="Bateria Heliar" class="foto"/>
+        <div class="meta">
+          <div><strong>Modelo:</strong> <span class="modelo">Equivalente</span></div>
+          <div><strong>Amperagem:</strong> <span class="amp">-</span></div>
+          <div><strong>Garantia:</strong> <span class="garantia">18 meses</span></div>
+        </div>
+        <div class="preco">
+          <div><strong>Valor:</strong> R$ <span class="valor">-</span></div>
+          <div class="parcelas">(10x R$ <span class="parcela">-</span>)</div>
+          <div class="media"><strong>Média últimos 90 dias:</strong><br/>
+            R$ <span class="rmin">-</span> ~ R$ <span class="rmax">-</span>
+          </div>
+        </div>
+        <div class="beneficios">
+          <div class="title">Benefícios:</div>
+          <ul>
+            <li>Original de Montadora</li>
+            <li>Garantia Nacional</li>
+            <li>Boa durabilidade</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- ECONÔMICA -->
+      <article class="bateria" data-brand="Economica">
+        <div class="bateria-head">
+          <h3>ECONÔMICA</h3>
+          <button class="pick" aria-label="Selecionar Econômica" data-brand="Economica"></button>
+        </div>
+        <img src="images/economica.png" alt="Bateria Econômica" class="foto"/>
+        <div class="meta">
+          <div><strong>Modelo:</strong> <span class="modelo">Equivalente</span></div>
+          <div><strong>Amperagem:</strong> <span class="amp">-</span></div>
+          <div><strong>Garantia:</strong> <span class="garantia">18 meses</span></div>
+        </div>
+        <div class="preco">
+          <div><strong>Valor:</strong> R$ <span class="valor">-</span></div>
+          <div class="parcelas">(10x R$ <span class="parcela">-</span>)</div>
+          <div class="media"><strong>Média últimos 90 dias:</strong><br/>
+            R$ <span class="rmin">-</span> ~ R$ <span class="rmax">-</span>
+          </div>
+        </div>
+        <div class="beneficios">
+          <div class="title">Benefícios:</div>
+          <ul>
+            <li>Menor custo imediato</li>
+            <li>Garantia Local</li>
+            <li>Média durabilidade</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="row">
+      <button id="btnContinuar" class="primary" disabled>Continuar</button>
+    </div>
+  </section>
+
+  <!-- FLUXO 3 -->
+  <section id="fluxo3" class="card hidden">
+    <h2>Entrega e Pagamento</h2>
+    <div class="row wrap">
+      <div class="col">
+        <label>Tipo de entrega</label>
+        <div class="chip-group" id="tipoEntrega">
+          <button class="chip selected" data-tipo="Imediata">Imediata</button>
+          <button class="chip" data-tipo="Agendada">Agendada</button>
+        </div>
+      </div>
+      <div class="col">
+        <label>Dia</label>
+        <button id="btnDia" class="select">Hoje</button>
+        <div id="menuDia" class="menu hidden">
+          <button data-dia="Hoje">Hoje</button>
+          <button data-dia="Amanhã">Amanhã</button>
+        </div>
+      </div>
+      <div class="col">
+        <label>Hora</label>
+        <button id="btnHora" class="select">Selecione</button>
+        <div id="menuHora" class="menu hidden"></div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <label>Nome</label>
+        <input id="nome"/>
+      </div>
+      <div class="col">
+        <label>Telefone</label>
+        <input id="telefone" placeholder="DDD + número"/>
+      </div>
+      <div class="col">
+        <label>Email</label>
+        <input id="email"/>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col grow">
+        <label>Endereço</label>
+        <input id="endereco" placeholder="Rua/Avenida, Número, Bairro"/>
+      </div>
+      <div class="col">
+        <label>Complemento/Referência</label>
+        <input id="complemento"/>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <label>Forma de pagamento</label>
+        <div class="chip-group" id="pagamento">
+          <button class="chip selected" data-pag="Pix">Pix</button>
+          <button class="chip" data-pag="Débito">Débito</button>
+          <button class="chip" data-pag="Crédito">Crédito</button>
+          <button class="chip" data-pag="Dinheiro">Dinheiro</button>
+        </div>
+        <div id="parcelasBox" class="hidden">
+          <label>Parcelas (Crédito)</label>
+          <select id="parcelas"></select>
+          <div id="valorParcela" class="muted"></div>
+        </div>
+        <div class="alert">Pagamento apenas na entrega</div>
+      </div>
+    </div>
+
+    <div class="row">
+      <button id="btnFinalizar" class="primary">Finalizar e enviar no WhatsApp</button>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
